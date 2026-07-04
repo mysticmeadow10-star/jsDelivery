@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Await</title>
+</head>
+<body>
+    <h1 id="status"></h1>
+    <h1 id="result"></h1>
+
+    <button onclick="startDelivery()">Click Here.</button>
+
+    <script>
+        function delay(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+
+        async function startDelivery() {
+            await delay(3000);
+            document.getElementById("status").innerHTML = "Out for delivery";
+
+            await delay(2000);
+            document.getElementById("result").innerHTML = "your order has arrrived.";
+        }
+    </script>
+    
+</body>
+</html>
